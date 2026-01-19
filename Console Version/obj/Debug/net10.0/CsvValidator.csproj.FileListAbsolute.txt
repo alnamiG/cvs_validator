@@ -1,0 +1,42 @@
+C:\Users\Admin\Desktop\HST Assignment\bin\Debug\net10.0\CsvValidator.exe
+C:\Users\Admin\Desktop\HST Assignment\bin\Debug\net10.0\CsvValidator.deps.json
+C:\Users\Admin\Desktop\HST Assignment\bin\Debug\net10.0\CsvValidator.runtimeconfig.json
+C:\Users\Admin\Desktop\HST Assignment\bin\Debug\net10.0\CsvValidator.dll
+C:\Users\Admin\Desktop\HST Assignment\bin\Debug\net10.0\CsvValidator.pdb
+C:\Users\Admin\Desktop\HST Assignment\obj\Debug\net10.0\CsvValidator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\HST Assignment\obj\Debug\net10.0\CsvValidator.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\HST Assignment\obj\Debug\net10.0\CsvValidator.AssemblyInfo.cs
+C:\Users\Admin\Desktop\HST Assignment\obj\Debug\net10.0\CsvValidator.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\HST Assignment\obj\Debug\net10.0\CsvValidator.dll
+C:\Users\Admin\Desktop\HST Assignment\obj\Debug\net10.0\refint\CsvValidator.dll
+C:\Users\Admin\Desktop\HST Assignment\obj\Debug\net10.0\CsvValidator.pdb
+C:\Users\Admin\Desktop\HST Assignment\obj\Debug\net10.0\CsvValidator.genruntimeconfig.cache
+C:\Users\Admin\Desktop\HST Assignment\obj\Debug\net10.0\ref\CsvValidator.dll
+C:\Users\Admin\Desktop\HST BACKup\HST Assignment\bin\Debug\net10.0\CsvValidator.exe
+C:\Users\Admin\Desktop\HST BACKup\HST Assignment\bin\Debug\net10.0\CsvValidator.deps.json
+C:\Users\Admin\Desktop\HST BACKup\HST Assignment\bin\Debug\net10.0\CsvValidator.runtimeconfig.json
+C:\Users\Admin\Desktop\HST BACKup\HST Assignment\bin\Debug\net10.0\CsvValidator.dll
+C:\Users\Admin\Desktop\HST BACKup\HST Assignment\bin\Debug\net10.0\CsvValidator.pdb
+C:\Users\Admin\Desktop\HST BACKup\HST Assignment\obj\Debug\net10.0\CsvValidator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\HST BACKup\HST Assignment\obj\Debug\net10.0\CsvValidator.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\HST BACKup\HST Assignment\obj\Debug\net10.0\CsvValidator.AssemblyInfo.cs
+C:\Users\Admin\Desktop\HST BACKup\HST Assignment\obj\Debug\net10.0\CsvValidator.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\HST BACKup\HST Assignment\obj\Debug\net10.0\CsvValidator.dll
+C:\Users\Admin\Desktop\HST BACKup\HST Assignment\obj\Debug\net10.0\refint\CsvValidator.dll
+C:\Users\Admin\Desktop\HST BACKup\HST Assignment\obj\Debug\net10.0\CsvValidator.pdb
+C:\Users\Admin\Desktop\HST BACKup\HST Assignment\obj\Debug\net10.0\CsvValidator.genruntimeconfig.cache
+C:\Users\Admin\Desktop\HST BACKup\HST Assignment\obj\Debug\net10.0\ref\CsvValidator.dll
+C:\Users\Admin\Desktop\HST Assignment\Console Version\bin\Debug\net10.0\CsvValidator.exe
+C:\Users\Admin\Desktop\HST Assignment\Console Version\bin\Debug\net10.0\CsvValidator.deps.json
+C:\Users\Admin\Desktop\HST Assignment\Console Version\bin\Debug\net10.0\CsvValidator.runtimeconfig.json
+C:\Users\Admin\Desktop\HST Assignment\Console Version\bin\Debug\net10.0\CsvValidator.dll
+C:\Users\Admin\Desktop\HST Assignment\Console Version\bin\Debug\net10.0\CsvValidator.pdb
+C:\Users\Admin\Desktop\HST Assignment\Console Version\obj\Debug\net10.0\CsvValidator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\HST Assignment\Console Version\obj\Debug\net10.0\CsvValidator.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\HST Assignment\Console Version\obj\Debug\net10.0\CsvValidator.AssemblyInfo.cs
+C:\Users\Admin\Desktop\HST Assignment\Console Version\obj\Debug\net10.0\CsvValidator.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\HST Assignment\Console Version\obj\Debug\net10.0\CsvValidator.dll
+C:\Users\Admin\Desktop\HST Assignment\Console Version\obj\Debug\net10.0\refint\CsvValidator.dll
+C:\Users\Admin\Desktop\HST Assignment\Console Version\obj\Debug\net10.0\CsvValidator.pdb
+C:\Users\Admin\Desktop\HST Assignment\Console Version\obj\Debug\net10.0\CsvValidator.genruntimeconfig.cache
+C:\Users\Admin\Desktop\HST Assignment\Console Version\obj\Debug\net10.0\ref\CsvValidator.dll
